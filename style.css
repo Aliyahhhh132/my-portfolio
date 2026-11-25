@@ -2,10 +2,6 @@ body{
     background-color:powderblue;
 }
 
-.robot{
-    width: 50%;
-}
-
 .me{ 
     width: 250px;
     height: 250px;
@@ -15,5 +11,5 @@ body{
 }
 
 a {
-    colour: black;
+    color: palevioletred;
 }
