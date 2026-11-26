@@ -13,3 +13,9 @@ body{
 a {
     color: palevioletred;
 }
+
+p {
+    font-family; monospace;
+    text-align: center;
+    color: black
+}
