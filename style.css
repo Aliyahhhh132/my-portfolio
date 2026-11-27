@@ -43,7 +43,7 @@ h4 {
     font-size: 30px;
     margin-right: 100px;
     text-align: right;
-    margin-bottom: 60px;
+ 
 }
 
 h5 {
@@ -53,12 +53,8 @@ h5 {
 }
 
 .me {
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
-    object-position: center 40%;
     border-radius: 50%;
-    margin: -60px 200px 0;
+    margin: -10px 150px;
     transform: scale(2);
 }
 
@@ -79,20 +75,30 @@ h5 {
     transform: scale(1.5);
 }
 
-.blender-images {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    gap: 30px;
-    margin: 50px;
-    transform: scale(0.5);
-
+.blend1 {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 30px;
+  top: 450px;
+  left: 100px;
 }
-
-.blender-images img {
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 30px;
-    transform: scale(0.5);
+.blend2 {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 30px;
+  top: 450px;
+  left: 100px;
+}
+.blend3 {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 30px;
+  top: 450px;
+  left: 100px;
 }
