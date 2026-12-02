@@ -56,3 +56,59 @@ h5 {
     gap: 50px;
     align-items: center;
 }
+
+.luz {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.desk {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.pots {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.beach {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.mushroom {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.donut {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.kitchen {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
+
+.cactus {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 30px;
+  transform: scale(0.5);
+}
