@@ -2,14 +2,6 @@ body{
     background-color:#B7E1EB;
 }
 
-.me{ 
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 50%;
-    margin: 25px 0;
-}
-
 a {
     color: rgb(0, 0, 0);
       margin: 150px 150px 0;
@@ -58,8 +50,12 @@ h5 {
 
 .me {
     border-radius: 50%;
-    margin: -10px 150px;
     transform: scale(2);
+    margin: -10px 150px;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+
 }
 
 .menu {
