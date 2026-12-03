@@ -57,58 +57,31 @@ h5 {
     align-items: center;
 }
 
-.luz {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
+.luz, .desk, .pots, .beach, .mushroom, .donut, .kitchen, .cactus, .desk, .cactus {
+      margin-top: 30px;
+      margin-left: 30px;
+      margin-right: 30px;
+
+
 }
 
-.desk {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
+.row {
+    display: block;
+    column-count: 3;
+    column-gap: 15px;
 }
 
-.pots {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
+.row > div {
+    padding: 5px;
+    display: inline-block;
+    width: 100%;
+    break-inside: avoid;
+
 }
 
-.beach {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
-}
+.row img {
+    width: 100%;
+    height: auto;
+    display: block;
 
-.mushroom {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
-}
-
-.donut {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
-}
-
-.kitchen {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
-}
-
-.cactus {
-  position: absolute;
-  object-fit: cover;
-  border-radius: 30px;
-  transform: scale(0.5);
 }
